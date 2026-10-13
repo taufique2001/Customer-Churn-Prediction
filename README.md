@@ -79,10 +79,11 @@ Customer-Churn-Prediction/
 9. Model Building
     - Logistic Regression
     - Random Forest
-10. Model Evaluation
-11. Feature Importance Analysis
-12. Business Insights
-13. Save the Best Model
+    - XGBoost
+11. Model Evaluation
+12. Feature Importance Analysis
+13. Business Insights
+14. Save the Best Model
 
 ---
 
